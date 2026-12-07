@@ -21,5 +21,7 @@ def merge(esq, dir):
 	resultado += esq[i:]
 	resultado += dir[j:]
 	return resultado
+
+print(merge_sort(lista))
 #O(n log n) lineariticamente logarítmico, pois o tempo de execução cresce proporcionalmente ao número de elementos na lista,
 # mas com uma divisão e conquista que reduz o número de comparações necessárias.

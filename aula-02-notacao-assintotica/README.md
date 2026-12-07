@@ -66,7 +66,7 @@ Percorre uma lista de números com um `for` e imprime cada elemento. Complexidad
 ### Exercício 04 — `exercicio_04_merge_sort_onlogn.py` (O(n log n))
 Implementa o algoritmo Merge Sort (`merge_sort` + função auxiliar `merge`) para ordenar uma lista por divisão e conquista. Complexidade **O(n log n)**: a lista é dividida ao meio recursivamente (`log n` níveis), e cada nível de mesclagem (`merge`) percorre todos os `n` elementos — resultando em `n` operações repetidas por `log n` níveis de divisão.
 
-> **Observação:** o script define as funções `merge_sort` e `merge`, mas **não chama `merge_sort(lista)` nem imprime o resultado** — rodar o arquivo como está não produz nenhuma saída no terminal (confirmado em teste). O PDF de referência mostra o uso esperado, aplicando `merge_sort` sobre `[8, 4, 5, 2]` e obtendo `[2, 4, 5, 8]` como resultado. Para visualizar a ordenação, seria necessário adicionar algo como `print(merge_sort(lista))` ao final do arquivo.
+> **Observação:** o script original definia as funções `merge_sort` e `merge`, mas não chamava `merge_sort(lista)` nem imprimia o resultado — rodar o arquivo não produzia nenhuma saída no terminal. Foi adicionada a linha `print(merge_sort(lista))` ao final do arquivo para exibir o resultado da ordenação. Testado com a lista `[8, 3, 5, 4, 6, 2, 7, 1]`, o resultado é `[1, 2, 3, 4, 5, 6, 7, 8]` — corretamente ordenada.
 
 ### Exercício 05 — `exercicio_05_pares_on2.py` (O(n²))
 Imprime todos os pares possíveis `(i, j)` entre os elementos de uma lista, usando dois laços `for` aninhados sobre a mesma lista. Complexidade **O(n²) — quadrática**: para cada um dos `n` elementos do laço externo, o laço interno percorre novamente os `n` elementos, totalizando `n × n` impressões (testado com `[1, 2, 3]`, gerando as 9 combinações esperadas).
@@ -92,7 +92,11 @@ python3 exercicio_07_fibonacci_o2n.py
 # Informe um valor: 4
 ```
 
-O exercício 04 (Merge Sort) pode ser executado normalmente, mas não produzirá saída visível no terminal pelo motivo explicado na observação acima.
+O exercício 04 (Merge Sort) imprime a lista ordenada ao ser executado:
+```bash
+python3 exercicio_04_merge_sort_onlogn.py
+# [1, 2, 3, 4, 5, 6, 7, 8]
+```
 
 ## Referência
 
