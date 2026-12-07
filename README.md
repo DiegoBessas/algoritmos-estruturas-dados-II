@@ -1,0 +1,35 @@
+# Algoritmos e Estruturas de Dados II
+
+Repositório com o conteúdo das aulas, exercícios práticos e avaliações da disciplina de **Algoritmos e Estruturas de Dados II**, cursada no 2º período do curso de Engenharia de Software na FANS (Faculdade de Nova Serrana).
+
+Este repositório dá sequência ao trabalho iniciado em [`algoritmos-estruturas-dados-I`](https://github.com/SEU-USUARIO/algoritmos-estruturas-dados-I), aprofundando os conceitos de algoritmos e introduzindo estruturas de dados mais elaboradas.
+
+## Sobre a disciplina
+
+- **Curso:** Engenharia de Software
+- **Período:** 2º período
+- **Instituição:** FANS (Faculdade de Nova Serrana)
+
+> As informações de ementa, carga horária, professor(a) e bibliografia serão adicionadas assim que o plano de ensino da disciplina estiver disponível.
+
+## Tecnologias
+
+- Python 3
+
+> Esta seção será atualizada conforme novas aulas introduzirem bibliotecas ou ferramentas adicionais.
+
+## Estrutura do repositório
+
+Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teórico, os exercícios práticos resolvidos (quando houver) e instruções de execução.
+
+| Aula | Tópico | Conteúdo |
+|---|---|---|
+| [Aula 01](aula-01-tipos-de-dados/) | Tipos de Dados | Revisão comparativa de tipos de dados entre linguagens (Python, Java, C, C#, JavaScript, Kotlin, Swift, C/C++, Ruby); representação em memória; tipos primitivos, especiais e compostos |
+
+## Como executar os projetos
+
+Cada pasta de aula contém seu próprio `README.md` com instruções específicas de execução (`Como executar`). Em geral, os scripts são feitos em Python 3 e podem ser executados diretamente com:
+
+```bash
+python3 nome_do_arquivo.py
+```
