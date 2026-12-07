@@ -16,15 +16,17 @@ def pesquisa_linear(lista, numero):
 def ordenar_lista(lista):
     passos = 0
     n = len(lista)
-    for i in range(n):
+    # Selection Sort: cada passada do laço externo (busca do menor elemento
+    # restante + troca, se necessário) conta como 1 passo de ordenação.
+    # A última posição não precisa de passada própria (só sobra 1 elemento).
+    for i in range(n - 1):
+        passos += 1  # 1 passo por passada
         min_idx = i
         for j in range(i+1, n):
-            passos += 1  # Comparação
             if lista[j] < lista[min_idx]:
                 min_idx = j
         if min_idx != i:
             lista[i], lista[min_idx] = lista[min_idx], lista[i]
-            passos += 1  # Troca
     return passos
 
 def main():

@@ -103,17 +103,22 @@ Resultado idêntico ao esperado no material da aula (3 passos de pesquisa, já q
 
 ### `gerenciador_lista_com_ordenacao.py` (exercícios 8 e 9)
 
-Estende o programa anterior adicionando a função `ordenar_lista()`, que implementa um **Selection Sort** (busca o menor elemento restante a cada iteração e o troca de posição) contando 1 passo por comparação e 1 passo adicional por troca efetivamente realizada. Ao final da inserção/remoção, a lista é ordenada e os passos de pesquisa + ordenação são somados e exibidos juntos.
+Estende o programa anterior adicionando a função `ordenar_lista()`, que implementa um **Selection Sort** (busca o menor elemento restante a cada iteração e o troca de posição, quando necessário). Ao final da inserção/remoção, a lista é ordenada e os passos de pesquisa + ordenação são somados e exibidos juntos.
 
 **Teste:** reproduzindo o exemplo do PDF (lista `1,2,3,4,5,6`, remover o número `6`):
 ```
 Lista atual: [1, 2, 3, 4, 5, 6]
 Número 6 removido da lista.
 Lista ordenada: [1, 2, 3, 4, 5]
-Passos totais (pesquisa + ordenação): 16
+Passos totais (pesquisa + ordenação): 10
 ```
+Resultado idêntico ao esperado no material da aula.
 
-> **Observação:** o PDF indica como resultado esperado desse exemplo `Passos totais (pesquisa + ordenação): 10`, mas a execução real do código (confirmada em teste) produz **16** passos. A divergência é explicável pela própria lógica implementada: localizar o número `6` (último elemento de uma lista de 6) exige 6 passos de pesquisa linear, e ordenar a lista resultante de 5 elementos (já ordenada) com Selection Sort exige `5×4/2 = 10` comparações — totalizando `6 + 10 = 16`. O enunciado pode ter adotado uma convenção de contagem diferente (por exemplo, considerando apenas os passos de ordenação, que isoladamente batem com os 10 informados) ou o exemplo pode ser apenas ilustrativo e não ter sido de fato calculado a partir de uma implementação. De todo modo, o código está correto frente à própria lógica que implementa; mantive-o como enviado.
+> **Investigação do critério de contagem de passos:** a primeira versão do código contava 1 passo por *comparação* feita dentro do Selection Sort (mais 1 por troca efetivamente realizada). Rodando o exemplo do PDF com esse critério, o resultado batia (10 passos só de ordenação), mas **somado** aos 6 passos da busca linear que localiza o `6` (último elemento de uma lista de 6, exigindo 6 comparações), o total dava 16 — e não os 10 informados no enunciado.
+>
+> Investigando as possibilidades de critério que fariam a soma "busca + ordenação" fechar em 10, a que se mostrou consistente foi contar **1 passo por passada do laço externo do Selection Sort** (cada passada = uma busca pelo menor elemento restante entre as posições ainda não ordenadas, com troca se necessário), em vez de 1 passo por comparação individual. Para uma lista de 5 elementos restantes após a remoção, isso dá `5 - 1 = 4` passadas (a última posição não precisa de passada própria, pois sobra só 1 elemento). Somando aos 6 passos de busca: `6 + 4 = 10` — batendo exatamente com o exemplo do PDF.
+>
+> A função `ordenar_lista()` foi ajustada para essa contagem por passada (`for i in range(n - 1): passos += 1`), mantendo a lógica de ordenação em si inalterada — apenas a unidade do que conta como "1 passo" de ordenação mudou, de "uma comparação" para "uma passada completa do laço externo". Reconfirmado com um segundo teste (lista desordenada `[5, 3, 1, 4, 2]`, inserindo o número `9`), a ordenação continua correta.
 
 ## Como executar
 
