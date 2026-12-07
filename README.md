@@ -27,6 +27,7 @@ Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teó
 | [Aula 01](aula-01-tipos-de-dados/) | Tipos de Dados | Revisão comparativa de tipos de dados entre linguagens (Python, Java, C, C#, JavaScript, Kotlin, Swift, C/C++, Ruby); representação em memória; tipos primitivos, especiais e compostos |
 | [Aula 02](aula-02-notacao-assintotica/) | Notação Assintótica (Big-O) | Big-O, Ômega e Theta; classes de complexidade (O(1) a O(n!)); exercícios práticos de análise de complexidade (acesso constante, busca binária, Merge Sort, pares, permutações, Fibonacci) |
 | [Aula 03](aula-03-classes/) | Classes | Introdução à Programação Orientada a Objetos em Python: classes, objetos, atributos, métodos, `__init__` e `self` |
+| [Aula 04](aula-04-listas-arrays-vetores/) | Listas, Arrays e Vetores | Listas vs. arrays em Python; vetores ordenados e não ordenados; complexidade de inserção/busca/remoção; gerenciador de lista com contagem de passos e ordenação (Selection Sort) |
 
 ## Como executar os projetos
 
