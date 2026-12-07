@@ -25,6 +25,7 @@ Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teó
 | Aula | Tópico | Conteúdo |
 |---|---|---|
 | [Aula 01](aula-01-tipos-de-dados/) | Tipos de Dados | Revisão comparativa de tipos de dados entre linguagens (Python, Java, C, C#, JavaScript, Kotlin, Swift, C/C++, Ruby); representação em memória; tipos primitivos, especiais e compostos |
+| [Aula 02](aula-02-notacao-assintotica/) | Notação Assintótica (Big-O) | Big-O, Ômega e Theta; classes de complexidade (O(1) a O(n!)); exercícios práticos de análise de complexidade (acesso constante, busca binária, Merge Sort, pares, permutações, Fibonacci) |
 
 ## Como executar os projetos
 
