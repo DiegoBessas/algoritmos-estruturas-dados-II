@@ -16,6 +16,7 @@ Este repositório dá sequência ao trabalho iniciado em [`aeds-1`](https://gith
 
 - Python 3
 - `bcrypt`, `argon2-cffi` (Aula 07 — hashing de senhas)
+- `PyQt6` (Aula 09 — visualização gráfica de árvores binárias)
 
 > Esta seção será atualizada conforme novas aulas introduzirem bibliotecas ou ferramentas adicionais.
 
@@ -33,6 +34,7 @@ Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teó
 | [Aula 06](aula-06-hashing/) | Hashing | Tabelas hash, colisões, módulo `hashlib`, uso de salt; evolução de um sistema de cadastro/login de usuários (texto puro → hash → hash com salt) em 5 desafios |
 | [Aula 07](aula-07-criptografia-senhas/) | Criptografia de Senhas (Bcrypt, Argon2 e Scrypt) | Bibliotecas de hashing de senhas usadas na indústria; sistema de cadastro/login com Bcrypt, Scrypt e Argon2 |
 | [Aula 08](aula-08-atividade-avaliativa-01/) | Atividade Avaliativa 01 (Simulado de Revisão) | Simulado de 11 questões de revisão (notação assintótica, complexidade, tipos de dados e POO), com gabarito oficial e conferência questão a questão, incluindo scripts de verificação para os trechos de código analisados |
+| [Aula 09](aula-09-atividade-avaliativa-02/) | Atividade Avaliativa 02 (Prova de Árvores Binárias de Busca) | Construção de ABB a partir de entrada do usuário, cálculo de altura e de nível de um valor, combinação de duas árvores e visualização gráfica com PyQt6; inclui comparação entre a versão respondida na prova e a versão completa/corrigida |
 
 ## Como executar os projetos
 
