@@ -43,26 +43,3 @@ if __name__ == "__main__":
     script_dir = os.path.dirname(os.path.abspath(__file__))
     arquivo_usuarios = os.path.join(script_dir, "usuarios.txt")
     sys.exit(cadastrar_usuario(arquivo_usuarios))
-# cad_usuario.py
-from getpass import getpass
-
-def cadastrar_usuario(arquivo="usuarios.txt"):
-    usuario = input("Nome de usuário: ").strip()
-    if not usuario:
-        print("Usuário inválido.")
-        return
-
-    senha = getpass("Senha: ")
-    confirma = getpass("Confirme a senha: ")
-
-    if senha != confirma:
-        print("Erro: as senhas não coincidem. Cadastro cancelado.")
-        return
-
-    with open(arquivo, "a", encoding="utf-8") as f:
-        f.write(f"{usuario}:{senha}\n")
-
-    print("Usuário cadastrado com sucesso.")
-
-if __name__ == "__main__":
-    cadastrar_usuario()

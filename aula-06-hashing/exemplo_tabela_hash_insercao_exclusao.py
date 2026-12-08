@@ -15,12 +15,20 @@ class TabelaHash:
 
     def _funcao_hash(self, chave):
         """
-        Função de hash que mapeia uma chave a um endereço na tabela[cite: 91].
-        Usa o método da divisão, similar ao exemplo h(x) = x mod 7 do PDF.
+        Função de hash que mapeia uma chave a um endereço na tabela.
+        Usa o método da divisão, h(x) = x mod tamanho, como no exemplo do PDF.
         """
-        # Converte a chave (que pode ser string) para um inteiro antes do módulo.
-        # Usamos o hash nativo do Python para obter um valor numérico da chave.
-        return hash(chave) % self.tamanho
+        # Se a chave representa um número (str numérica ou int), usa o valor
+        # numérico diretamente em x mod tamanho -- isso reproduz de forma
+        # determinística o exemplo do PDF (h(50)=1, h(23)=2, colisão com 51 etc.).
+        # Para chaves não numéricas, usa o hash nativo do Python como alternativa
+        # genérica (nesse caso o endereço não é determinístico entre execuções,
+        # pois o Python randomiza o hash de strings por padrão).
+        try:
+            chave_numerica = int(chave)
+        except (TypeError, ValueError):
+            chave_numerica = hash(chave)
+        return chave_numerica % self.tamanho
 
     def inserir(self, chave, valor):
         """
