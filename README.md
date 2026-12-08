@@ -2,7 +2,7 @@
 
 Repositório com o conteúdo das aulas, exercícios práticos e avaliações da disciplina de **Algoritmos e Estruturas de Dados II**, cursada no 2º período do curso de Engenharia de Software na FANS (Faculdade de Nova Serrana).
 
-Este repositório dá sequência ao trabalho iniciado em [`algoritmos-estruturas-dados-I`](https://github.com/SEU-USUARIO/algoritmos-estruturas-dados-I), aprofundando os conceitos de algoritmos e introduzindo estruturas de dados mais elaboradas.
+Este repositório dá sequência ao trabalho iniciado em [`aeds-1`](https://github.com/DiegoBessas/aeds-1), aprofundando os conceitos de algoritmos e introduzindo estruturas de dados mais elaboradas.
 
 ## Sobre a disciplina
 
@@ -15,6 +15,7 @@ Este repositório dá sequência ao trabalho iniciado em [`algoritmos-estruturas
 ## Tecnologias
 
 - Python 3
+- `bcrypt`, `argon2-cffi` (Aula 07 — hashing de senhas)
 
 > Esta seção será atualizada conforme novas aulas introduzirem bibliotecas ou ferramentas adicionais.
 
@@ -30,6 +31,7 @@ Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teó
 | [Aula 04](aula-04-listas-arrays-vetores/) | Listas, Arrays e Vetores | Listas vs. arrays em Python; vetores ordenados e não ordenados; complexidade de inserção/busca/remoção; gerenciador de lista com contagem de passos e ordenação (Selection Sort) |
 | [Aula 05](aula-05-arvores/) | Árvores | Árvores genéricas, binárias, BST, Heap, Trie e AVL (com rotações de balanceamento); 10 implementações práticas em Python |
 | [Aula 06](aula-06-hashing/) | Hashing | Tabelas hash, colisões, módulo `hashlib`, uso de salt; evolução de um sistema de cadastro/login de usuários (texto puro → hash → hash com salt) em 5 desafios |
+| [Aula 07](aula-07-criptografia-senhas/) | Criptografia de Senhas (Bcrypt, Argon2 e Scrypt) | Bibliotecas de hashing de senhas usadas na indústria; sistema de cadastro/login com Bcrypt, Scrypt e Argon2 |
 
 ## Como executar os projetos
 
