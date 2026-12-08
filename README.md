@@ -67,13 +67,13 @@ sistema-gestao-erp/
 ├── main_app.py              # janela principal, menu por perfil e tema visual
 └── src/
     ├── Models/models.py     # entidades SQLAlchemy (12 tabelas) e conexão com o banco
-    ├── Views/               # telas principais (listagens, dashboards, login)
+    ├── Views/               # telas principais (listagens, dashboards, login; historico_vendas_view.py é do meu grupo)
     ├── Components/          # diálogos e telas por módulo
     │   ├── Cadastro/        # pessoas e produtos
     │   ├── Comercial/       # venda, compra e filtros de vendas   <- meu grupo
     │   ├── Estoque/
     │   └── Financeiro/
-    └── Utils/               # conversão de valores e validações
+    └── Utils/               # conversão de valores e validações (validacoes_comercial.py é do meu grupo)
 ```
 
 **Fluxo de integração entre módulos.** O diferencial do projeto é que uma operação comercial dispara efeitos nos outros módulos dentro de **uma única transação** (se qualquer etapa falha, nada é gravado):
@@ -97,18 +97,20 @@ Durante o desenvolvimento, o modelo evoluiu: produtos e tabela de preço foram u
 
 ### Minha contribuição
 
-Meu grupo (três pessoas) ficou responsável pelo módulo **Comercial** (`src/Components/Comercial/`):
+Meu grupo (três pessoas) ficou responsável por **tudo o que envolve o setor Comercial**: os componentes em `src/Components/Comercial/`, a tela de histórico de vendas e as validações comerciais:
 
 - **Tela de venda** (`tela_venda.py`): seleção de cliente e data, inclusão de produtos com preenchimento automático do preço, tabela de itens com remoção, total em tempo real, escolha da forma de pagamento e finalização com a integração descrita acima.
 - **Tela de compra** (`tela_compra.py`): seleção de fornecedor, nota fiscal e data, inclusão de itens, cálculo de total e finalização com entrada em estoque e conta a pagar.
+- **Histórico de vendas** (`src/Views/historico_vendas_view.py`): listagem das vendas com busca por número do pedido ou por produto, filtros avançados e detalhamento do pedido com seus itens.
 - **Filtros do histórico de vendas** (`filtros_vendas_dialog.py`): filtro por período, status e faixa de valor, usado pela tela de histórico de vendas.
+- **Validações comerciais** (`src/Utils/validacoes_comercial.py`): classe `ValidadorComercial`, com validação de cliente, vendedor, limite de crédito, preço mínimo, validade de produtos, estoque e dados obrigatórios da venda.
 - Modelagem inicial das tabelas de pedidos de venda e de compra (diagrama acima).
 
 ### Pontos de evolução identificados
 
 Ao revisar o módulo Comercial depois da entrega, testei as telas de venda e compra em um banco local de teste (SQLite, sem acessar o banco da turma) e registrei melhorias possíveis:
 
-- **Validação de estoque na venda:** hoje é possível vender mais do que há em estoque (o saldo fica negativo). Já existe uma classe de validações comerciais (`validacoes_comercial.py`, com validação de estoque, cliente, preço mínimo e limite de crédito) que ainda não está ligada à tela de venda.
+- **Validação de estoque na venda:** hoje é possível vender mais do que há em estoque (o saldo fica negativo). A classe `ValidadorComercial` (`validacoes_comercial.py`), escrita pelo grupo, já implementa essa validação (além de cliente, preço mínimo e limite de crédito), mas ainda não foi ligada à tela de venda.
 - **Vendedor da venda:** o campo `vendedor_id` do pedido não é preenchido, pois a tela não recebe o usuário logado.
 - **Padronização de status:** a venda é gravada com o status `"FINALIZADO"`, enquanto o histórico e seus filtros esperam `F`, `P` e `C`; com isso, o filtro "Finalizada" não encontra as vendas.
 - **Itens de compra:** a tabela de itens de compra não guarda qual produto foi comprado, nem o pedido guarda o fornecedor (essa informação só aparece no lançamento financeiro).
