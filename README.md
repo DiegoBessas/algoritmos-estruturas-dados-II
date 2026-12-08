@@ -29,6 +29,7 @@ Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teó
 | [Aula 03](aula-03-classes/) | Classes | Introdução à Programação Orientada a Objetos em Python: classes, objetos, atributos, métodos, `__init__` e `self` |
 | [Aula 04](aula-04-listas-arrays-vetores/) | Listas, Arrays e Vetores | Listas vs. arrays em Python; vetores ordenados e não ordenados; complexidade de inserção/busca/remoção; gerenciador de lista com contagem de passos e ordenação (Selection Sort) |
 | [Aula 05](aula-05-arvores/) | Árvores | Árvores genéricas, binárias, BST, Heap, Trie e AVL (com rotações de balanceamento); 10 implementações práticas em Python |
+| [Aula 06](aula-06-hashing/) | Hashing | Tabelas hash, colisões, módulo `hashlib`, uso de salt; evolução de um sistema de cadastro/login de usuários (texto puro → hash → hash com salt) em 5 desafios |
 
 ## Como executar os projetos
 
