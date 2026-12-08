@@ -32,6 +32,7 @@ Cada aula possui sua própria pasta, contendo um `README.md` com o contexto teó
 | [Aula 05](aula-05-arvores/) | Árvores | Árvores genéricas, binárias, BST, Heap, Trie e AVL (com rotações de balanceamento); 10 implementações práticas em Python |
 | [Aula 06](aula-06-hashing/) | Hashing | Tabelas hash, colisões, módulo `hashlib`, uso de salt; evolução de um sistema de cadastro/login de usuários (texto puro → hash → hash com salt) em 5 desafios |
 | [Aula 07](aula-07-criptografia-senhas/) | Criptografia de Senhas (Bcrypt, Argon2 e Scrypt) | Bibliotecas de hashing de senhas usadas na indústria; sistema de cadastro/login com Bcrypt, Scrypt e Argon2 |
+| [Aula 08](aula-08-atividade-avaliativa-01/) | Atividade Avaliativa 01 (Simulado de Revisão) | Simulado de 11 questões de revisão (notação assintótica, complexidade, tipos de dados e POO), com gabarito oficial e conferência questão a questão, incluindo scripts de verificação para os trechos de código analisados |
 
 ## Como executar os projetos
 
