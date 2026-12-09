@@ -97,7 +97,9 @@ Durante o desenvolvimento, o modelo evoluiu: produtos e tabela de preço foram u
 
 ### Minha contribuição
 
-Meu grupo (três pessoas) ficou responsável por **tudo o que envolve o setor Comercial**: os componentes em `src/Components/Comercial/`, a tela de histórico de vendas e as validações comerciais:
+Meu grupo (três pessoas) ficou responsável por **tudo o que envolve o setor Comercial**: os componentes em `src/Components/Comercial/`, a tela de histórico de vendas e as validações comerciais. Esse módulo está publicado de forma independente, pronto para executar com dados de exemplo, em **[sgcfe-modulo-comercial](https://github.com/DiegoBessas/sgcfe-modulo-comercial)**.
+
+O que o grupo desenvolveu:
 
 - **Tela de venda** (`tela_venda.py`): seleção de cliente e data, inclusão de produtos com preenchimento automático do preço, tabela de itens com remoção, total em tempo real, escolha da forma de pagamento e finalização com a integração descrita acima.
 - **Tela de compra** (`tela_compra.py`): seleção de fornecedor, nota fiscal e data, inclusão de itens, cálculo de total e finalização com entrada em estoque e conta a pagar.
